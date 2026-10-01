@@ -35,8 +35,8 @@ const CAMPAIGNS: Campaign[] = [
     url: '/admin/settings/payments · evento PN_Trigger_MP',
     color: '#0050c3',
     previewSrc: '/screenshots/mp.png',
-    all: { views: 9480, uniqueViews: 9310, clicks: 3986, merchants: 9310, conversions: 660, gpvPositive: 643, gpvAccumulated: 812741184, gmvAccumulated: 1431480333 },
-    last30: { views: 3626, uniqueViews: 3605, clicks: 1537, merchants: 3605, conversions: 209, gpvPositive: 201, gpvAccumulated: 75560901, gmvAccumulated: 135207409 },
+    all: { views: 13060, uniqueViews: 12768, clicks: 5412, merchants: 12768, conversions: 910, gpvPositive: 889, gpvAccumulated: 1267316285, gmvAccumulated: 2182066730 },
+    last30: { views: 3580, uniqueViews: 3558, clicks: 1446, merchants: 3558, conversions: 223, gpvPositive: 212, gpvAccumulated: 98077390, gmvAccumulated: 140933876 },
   },
   {
     id: 'pp',
@@ -45,8 +45,8 @@ const CAMPAIGNS: Campaign[] = [
     url: '/admin/settings/payments · evento PN_Trigger_PP',
     color: '#00b4e6',
     previewSrc: '/screenshots/pp.png',
-    all: { views: 4249, uniqueViews: 4145, clicks: 1061, merchants: 4145, conversions: 255, gpvPositive: 250, gpvAccumulated: 454392434, gmvAccumulated: 699930920 },
-    last30: { views: 1613, uniqueViews: 1607, clicks: 401, merchants: 1607, conversions: 79, gpvPositive: 76, gpvAccumulated: 35517505, gmvAccumulated: 53373123 },
+    all: { views: 5828, uniqueViews: 5656, clicks: 1413, merchants: 5656, conversions: 382, gpvPositive: 372, gpvAccumulated: 921142093, gmvAccumulated: 1540210520 },
+    last30: { views: 1579, uniqueViews: 1569, clicks: 355, merchants: 1569, conversions: 77, gpvPositive: 72, gpvAccumulated: 54541455, gmvAccumulated: 137999072 },
   },
   {
     id: 'cpt',
@@ -55,8 +55,8 @@ const CAMPAIGNS: Campaign[] = [
     url: '/admin/account/transaction-fees/ · evento PN_Trigger_CPT',
     color: '#953e91',
     previewSrc: '/screenshots/cpt.png',
-    all: { views: 12627, uniqueViews: 11426, clicks: 1945, merchants: 11426, conversions: 455, gpvPositive: 446, gpvAccumulated: 1556604398, gmvAccumulated: 3320780483 },
-    last30: { views: 4715, uniqueViews: 4631, clicks: 745, merchants: 4631, conversions: 130, gpvPositive: 126, gpvAccumulated: 393797072, gmvAccumulated: 825614160 },
+    all: { views: 17025, uniqueViews: 14963, clicks: 2620, merchants: 14963, conversions: 674, gpvPositive: 659, gpvAccumulated: 2967881224, gmvAccumulated: 6557278072 },
+    last30: { views: 4398, uniqueViews: 4321, clicks: 692, merchants: 4321, conversions: 161, gpvPositive: 152, gpvAccumulated: 398688868, gmvAccumulated: 1499746520 },
   },
 ];
 
@@ -82,15 +82,15 @@ const MONTHLY_COMPARISON: { label: string; data: MonthMetrics }[] = [
     label: 'Julio 2026',
     data: {
       views: 9239,
-      uniqueViews: 9120,
+      uniqueViews: 9115,
       clicks: 2438,
-      merchants: 8034,
-      conversions: 632,
-      gpvPositive: 620,
+      merchants: 8031,
+      conversions: 619,
+      gpvPositive: 610,
       byCampaign: {
-        MP: { views: 3287, uniqueViews: 3266, clicks: 1378, conversions: 295 },
-        PP: { views: 1560, uniqueViews: 1552, clicks: 384, conversions: 110 },
-        CPT: { views: 4392, uniqueViews: 4302, clicks: 676, conversions: 227 },
+        MP: { views: 3287, uniqueViews: 3265, clicks: 1378, conversions: 247 },
+        PP: { views: 1560, uniqueViews: 1552, clicks: 384, conversions: 122 },
+        CPT: { views: 4392, uniqueViews: 4298, clicks: 676, conversions: 250 },
       },
     },
   },
@@ -98,15 +98,31 @@ const MONTHLY_COMPARISON: { label: string; data: MonthMetrics }[] = [
     label: 'Agosto 2026',
     data: {
       views: 10239,
-      uniqueViews: 10120,
+      uniqueViews: 10121,
       clicks: 2767,
-      merchants: 8884,
-      conversions: 431,
-      gpvPositive: 416,
+      merchants: 8883,
+      conversions: 692,
+      gpvPositive: 677,
       byCampaign: {
-        MP: { views: 3738, uniqueViews: 3716, clicks: 1584, conversions: 218 },
-        PP: { views: 1666, uniqueViews: 1659, clicks: 416, conversions: 81 },
-        CPT: { views: 4835, uniqueViews: 4745, clicks: 767, conversions: 132 },
+        MP: { views: 3738, uniqueViews: 3718, clicks: 1584, conversions: 319 },
+        PP: { views: 1666, uniqueViews: 1659, clicks: 416, conversions: 135 },
+        CPT: { views: 4835, uniqueViews: 4744, clicks: 767, conversions: 238 },
+      },
+    },
+  },
+  {
+    label: 'Septiembre 2026',
+    data: {
+      views: 9557,
+      uniqueViews: 9448,
+      clicks: 2493,
+      merchants: 8352,
+      conversions: 461,
+      gpvPositive: 436,
+      byCampaign: {
+        MP: { views: 3580, uniqueViews: 3558, clicks: 1446, conversions: 223 },
+        PP: { views: 1579, uniqueViews: 1569, clicks: 355, conversions: 77 },
+        CPT: { views: 4398, uniqueViews: 4321, clicks: 692, conversions: 161 },
       },
     },
   },
@@ -117,8 +133,8 @@ const MONTHLY_COMPARISON: { label: string; data: MonthMetrics }[] = [
 // A diferencia del resto de las métricas generales, este valor NO es una suma de las
 // 3 campañas — ya contempla el overlap de merchants que vieron más de un trigger.
 const GENERAL_MERCHANTS_DEDUP: Record<Period, number> = {
-  all: 21172,
-  last30: 8650,
+  all: 28156,
+  last30: 8352,
 };
 
 // Conversiones únicas reales (deduplicadas, atribuidas last-touch a UNA sola campaña
@@ -126,8 +142,8 @@ const GENERAL_MERCHANTS_DEDUP: Record<Period, number> = {
 // habiendo visto más de un trigger ya está asignado a una sola — por eso la suma de las
 // 3 campañas coincide exactamente con este total general.
 const GENERAL_CONVERSIONS_DEDUP: Record<Period, number> = {
-  all: 1370,
-  last30: 418,
+  all: 1966,
+  last30: 461,
 };
 
 function pct(numerator: number, denominator: number) {
@@ -192,7 +208,7 @@ export default function Page() {
   const gpvShare = pct(totals.gpvPositive, totals.conversions);
   const gpvOfGmv = pct(totals.gpvAccumulated, totals.gmvAccumulated);
 
-  const periodLabel = period === 'all' ? 'All time (9 jun – 31 ago 2026)' : 'Últimos 30 días';
+  const periodLabel = period === 'all' ? 'All time (9 jun – 30 sep 2026)' : 'Septiembre 2026';
 
   return (
     <>
@@ -230,7 +246,7 @@ export default function Page() {
             className={period === 'last30' ? 'active' : ''}
             onClick={() => setPeriod('last30')}
           >
-            Últimos 30 días
+            Septiembre
           </button>
         </div>
       </div>
@@ -417,43 +433,49 @@ export default function Page() {
 
         <section className="block container">
           <div className="section-title">
-            <h2>Comparativo mensual: Agosto vs. Julio</h2>
+            <h2>Comparativo mensual: Julio vs. Agosto vs. Septiembre</h2>
           </div>
 
           <div className="month-compare-table">
-            <div className="mct-row mct-header">
+            <div className="mct-row-3 mct-header">
               <span>Métrica</span>
               <span>Julio</span>
               <span>Agosto</span>
-              <span>Variación</span>
+              <span>Septiembre</span>
+              <span>Var. (ago→sep)</span>
             </div>
 
             {(() => {
               const jul = MONTHLY_COMPARISON[0].data;
               const ago = MONTHLY_COMPARISON[1].data;
+              const sep = MONTHLY_COMPARISON[2].data;
               const julCtr = jul.clicks / jul.uniqueViews;
               const agoCtr = ago.clicks / ago.uniqueViews;
+              const sepCtr = sep.clicks / sep.uniqueViews;
               const julCvr = jul.conversions / jul.merchants;
               const agoCvr = ago.conversions / ago.merchants;
+              const sepCvr = sep.conversions / sep.merchants;
               const julGpv = jul.gpvPositive / jul.conversions;
               const agoGpv = ago.gpvPositive / ago.conversions;
+              const sepGpv = sep.gpvPositive / sep.conversions;
 
-              const rows: { label: string; jul: string; ago: string; d: { text: string; dir: 'up' | 'down' | 'flat' } }[] = [
-                { label: 'Views totales', jul: fmt(jul.views), ago: fmt(ago.views), d: delta(ago.views, jul.views) },
-                { label: 'Views únicos', jul: fmt(jul.uniqueViews), ago: fmt(ago.uniqueViews), d: delta(ago.uniqueViews, jul.uniqueViews) },
-                { label: 'Clicks únicos', jul: fmt(jul.clicks), ago: fmt(ago.clicks), d: delta(ago.clicks, jul.clicks) },
-                { label: 'CTR', jul: `${(julCtr * 100).toFixed(1)}%`, ago: `${(agoCtr * 100).toFixed(1)}%`, d: deltaPp(agoCtr * 100, julCtr * 100) },
-                { label: 'Merchants únicos impactados', jul: fmt(jul.merchants), ago: fmt(ago.merchants), d: delta(ago.merchants, jul.merchants) },
-                { label: 'Conversiones', jul: fmt(jul.conversions), ago: fmt(ago.conversions), d: delta(ago.conversions, jul.conversions) },
-                { label: 'CVR', jul: `${(julCvr * 100).toFixed(1)}%`, ago: `${(agoCvr * 100).toFixed(1)}%`, d: deltaPp(agoCvr * 100, julCvr * 100) },
-                { label: 'Conversiones con GPV > 0', jul: `${(julGpv * 100).toFixed(1)}%`, ago: `${(agoGpv * 100).toFixed(1)}%`, d: deltaPp(agoGpv * 100, julGpv * 100) },
+              const rows: { label: string; jul: string; ago: string; sep: string; d: { text: string; dir: DeltaDir } }[] = [
+                { label: 'Views totales', jul: fmt(jul.views), ago: fmt(ago.views), sep: fmt(sep.views), d: delta(sep.views, ago.views) },
+                { label: 'Views únicos', jul: fmt(jul.uniqueViews), ago: fmt(ago.uniqueViews), sep: fmt(sep.uniqueViews), d: delta(sep.uniqueViews, ago.uniqueViews) },
+                { label: 'Clicks únicos', jul: fmt(jul.clicks), ago: fmt(ago.clicks), sep: fmt(sep.clicks), d: delta(sep.clicks, ago.clicks) },
+                { label: 'CTR', jul: `${(julCtr * 100).toFixed(1)}%`, ago: `${(agoCtr * 100).toFixed(1)}%`, sep: `${(sepCtr * 100).toFixed(1)}%`, d: deltaPp(sepCtr * 100, agoCtr * 100) },
+                { label: 'Merchants únicos impactados', jul: fmt(jul.merchants), ago: fmt(ago.merchants), sep: fmt(sep.merchants), d: delta(sep.merchants, ago.merchants) },
+                { label: 'Conversiones', jul: fmt(jul.conversions), ago: fmt(ago.conversions), sep: fmt(sep.conversions), d: delta(sep.conversions, ago.conversions) },
+                { label: 'CVR', jul: `${(julCvr * 100).toFixed(1)}%`, ago: `${(agoCvr * 100).toFixed(1)}%`, sep: `${(sepCvr * 100).toFixed(1)}%`, d: deltaPp(sepCvr * 100, agoCvr * 100) },
+                { label: 'Conversiones con GPV > 0', jul: `${(julGpv * 100).toFixed(1)}%`, ago: `${(agoGpv * 100).toFixed(1)}%`, sep: `${(sepGpv * 100).toFixed(1)}%`, d: deltaPp(sepGpv * 100, agoGpv * 100) },
               ];
 
               return rows.map((r) => (
-                <div className="mct-row" key={r.label}>
+                <div className="mct-row-3" key={r.label}>
                   <span className="mct-label">{r.label}</span>
                   <span>{r.jul}</span>
                   <span>{r.ago}</span>
+                  <span>{r.sep}</span>
                   <span className={`mct-delta mct-${r.d.dir}`}>
                     {r.d.dir === 'up' ? '▲' : r.d.dir === 'down' ? '▼' : '—'} {r.d.text}
                   </span>
@@ -465,21 +487,24 @@ export default function Page() {
           <div className="mct-note">
             Cada mes agrupa a los merchants por la primera vez que vieron cualquiera de los 3
             triggers dentro de ese mes calendario (cohorte por mes), con la misma metodología de
-            dedup y atribución last-touch que el resto del tablero.
+            dedup y atribución last-touch que el resto del tablero. La columna de variación
+            compara agosto vs. septiembre (los dos meses más recientes).
             <br />
-            <strong>Sobre la caída de CVR en agosto:</strong> es esperable, no es una caída de
-            performance. La cohorte de agosto tuvo mucho menos tiempo para convertir al momento de
-            este corte (31 ago) que la de julio — a más días desde la exposición, más chance de que
-            el estado de Pago Nube ya haya cambiado.
+            <strong>Sobre la caída de CVR en septiembre:</strong> es esperable, no es una caída de
+            performance. La cohorte de septiembre tuvo mucho menos tiempo para convertir al
+            momento de este corte (30 sep) que las de julio y agosto — a más días desde la
+            exposición, más chance de que el estado de Pago Nube ya haya cambiado.
           </div>
 
           <div className="campaign-grid mct-by-campaign">
             {(['MP', 'PP', 'CPT'] as const).map((camp) => {
               const jul = MONTHLY_COMPARISON[0].data.byCampaign[camp];
               const ago = MONTHLY_COMPARISON[1].data.byCampaign[camp];
+              const sep = MONTHLY_COMPARISON[2].data.byCampaign[camp];
               const meta = CAMPAIGNS.find((c) => c.id === camp.toLowerCase())!;
               const julCvr = pct(jul.conversions, jul.uniqueViews);
               const agoCvr = pct(ago.conversions, ago.uniqueViews);
+              const sepCvr = pct(sep.conversions, sep.uniqueViews);
               return (
                 <div
                   key={camp}
@@ -490,15 +515,15 @@ export default function Page() {
                     <span className="cc-tag">{meta.tag}</span>
                   </div>
                   <div className="cc-metric-row">
-                    <span className="m-label">Conversiones jul → ago</span>
+                    <span className="m-label">Conversiones jul → ago → sep</span>
                     <span className="m-value">
-                      {fmt(jul.conversions)} → {fmt(ago.conversions)}
+                      {fmt(jul.conversions)} → {fmt(ago.conversions)} → {fmt(sep.conversions)}
                     </span>
                   </div>
                   <div className="cc-metric-row highlight">
-                    <span className="m-label">CVR jul → ago</span>
+                    <span className="m-label">CVR jul → ago → sep</span>
                     <span className="m-value">
-                      {julCvr} → {agoCvr}
+                      {julCvr} → {agoCvr} → {sepCvr}
                     </span>
                   </div>
                 </div>
@@ -515,7 +540,7 @@ export default function Page() {
             <div className="insight-item">
               <span className="bullet">1</span>
               <span className="txt">
-                <strong>MP lidera tanto en CTR (42,8%) como en CVR (7,1% all time, atribución last-touch)</strong>:
+                <strong>MP lidera tanto en CTR (42,4%) como en CVR (7,1% all time, atribución last-touch)</strong>:
                 al interceptar al merchant justo cuando está a punto de activar Mercado Pago,
                 genera casi 2,5x más clicks proporcionales que CPT — y esa mayor intención también
                 se traduce en la conversión más alta de las 3 comms.
@@ -524,8 +549,8 @@ export default function Page() {
             <div className="insight-item">
               <span className="bullet">2</span>
               <span className="txt">
-                <strong>PP queda segundo en conversión (CVR 6,2% all time)</strong>, pese a tener el
-                reach más chico (4.145 merchants). El argumento de transferencias automáticas vs.
+                <strong>PP queda segundo en conversión (CVR 6,8% all time)</strong>, pese a tener el
+                reach más chico (5.656 merchants). El argumento de transferencias automáticas vs.
                 verificación manual parece resolver una fricción real y concreta — MP y PP
                 convierten a tasas más parecidas entre sí que frente a CPT.
               </span>
@@ -533,8 +558,8 @@ export default function Page() {
             <div className="insight-item">
               <span className="bullet">3</span>
               <span className="txt">
-                <strong>CPT tiene el mayor alcance (11.426 merchants impactados, ~46% del total)</strong>
-                {' '}pero la conversión más baja (4,0%). El merchant que revisa costos por transacción
+                <strong>CPT tiene el mayor alcance (14.963 merchants impactados, ~45% del total)</strong>
+                {' '}pero la conversión más baja (4,5%). El merchant que revisa costos por transacción
                 está en modo comparativo, no necesariamente en modo de decisión inmediata — más
                 awareness, menos acción directa.
               </span>
@@ -542,8 +567,8 @@ export default function Page() {
             <div className="insight-item">
               <span className="bullet">4</span>
               <span className="txt">
-                <strong>El CVR de últimos 30 días es más bajo que el CVR all time en las 3 comms</strong>
-                {' '}(general: 4,8% vs 6,5%). Esperable: la conversión ahora exige que el cambio de
+                <strong>El CVR de septiembre es más bajo que el CVR all time en las 3 comms</strong>
+                {' '}(general: 5,5% vs 7,0%). Esperable: la conversión ahora exige que el cambio de
                 estado de Pago Nube sea posterior a la exposición, así que los merchants expuestos
                 hace más tiempo tuvieron más días para convertir dentro de esa ventana. No es una
                 caída de performance de la comunicación.
@@ -552,7 +577,7 @@ export default function Page() {
             <div className="insight-item">
               <span className="bullet">5</span>
               <span className="txt">
-                <strong>El CTR general se mantiene estable entre ventanas (28,1% all time vs 27,3% últimos 30 días)</strong>,
+                <strong>El CTR general se mantiene estable entre ventanas (28,3% all time vs 26,4% en septiembre)</strong>,
                 lo que indica que el copy y el timing de los triggers siguen siendo relevantes para
                 la audiencia sin señales de fatiga.
               </span>
@@ -560,9 +585,9 @@ export default function Page() {
             <div className="insight-item">
               <span className="bullet">6</span>
               <span className="txt">
-                <strong>1 de cada 6,7 merchants impactados vio más de un trigger</strong> (3.709 de
-                24.881, ~15%). El cruce más frecuente es MP-CPT (1.951 merchants), seguido de
-                MP-PP (1.241) — coherente con que ambos comparten el flujo de configuración de
+                <strong>1 de cada 6,4 merchants impactados vio más de un trigger</strong> (5.231 de
+                33.387, ~15,7%). El cruce más frecuente es MP-CPT (2.753 merchants), seguido de
+                MP-PP (1.763) — coherente con que ambos comparten el flujo de configuración de
                 medios de pago. El número de "merchants únicos impactados" ya está corregido por
                 este overlap.
               </span>
@@ -579,19 +604,19 @@ export default function Page() {
             <div className="insight-item">
               <span className="bullet">8</span>
               <span className="txt">
-                <strong>Los merchants que activaron generaron ~$3.390M en GPV vía Pago Nube desde
+                <strong>Los merchants que activaron generaron ~$5.156M en GPV vía Pago Nube desde
                 que activaron</strong> (ventana de 90 días, que cubre todo el período de la campaña).
-                CPT lidera en GPV total ($1.867M) a pesar de tener el CVR más bajo — su volumen de
-                conversiones (455) más que compensa la tasa de conversión menor.
+                CPT lidera en GPV total ($2.968M) a pesar de tener el CVR más bajo — su volumen de
+                conversiones (674) más que compensa la tasa de conversión menor.
               </span>
             </div>
             <div className="insight-item">
               <span className="bullet">9</span>
               <span className="txt">
-                <strong>Pago Nube ya representa el 51,8% del GMV de esos merchants desde que activaron</strong>{' '}
-                ($2.824M de GPV sobre $5.452M de GMV, medido desde la fecha real de activación de
+                <strong>Pago Nube ya representa el 50,2% del GMV de esos merchants desde que activaron</strong>{' '}
+                ($5.156M de GPV sobre $10.280M de GMV, medido desde la fecha real de activación de
                 cada uno, con los $ de reactivaciones contaminadas excluidos en las 3 campañas). Por
-                campaña: PP 64,9%, MP 56,8%, CPT 46,9%.
+                campaña: PP 59,8%, MP 58,1%, CPT 45,3%.
               </span>
             </div>
           </div>
@@ -614,16 +639,16 @@ export default function Page() {
               <strong>Merchants únicos impactados (general):</strong> a diferencia del resto de
               las métricas generales, este número NO es una suma de las 3 campañas — es el total
               real deduplicado, calculado cruzando los exports crudos de sesiones de las 3 comms
-              (Company: ID). Hay overlap real entre campañas: 3.709 merchants vieron más de un
-              trigger, por lo que el total único (21.172 all time) es menor que la suma simple de
-              los 3 campañas (24.881).
+              (Company: ID). Hay overlap real entre campañas: 5.231 merchants vieron más de un
+              trigger, por lo que el total único (28.156 all time) es menor que la suma simple de
+              los 3 campañas (33.387).
             </li>
             <li>
               <strong>Conversiones (por campaña):</strong> a cada merchant convertido se le asigna
               <strong> una sola campaña por atribución last-touch</strong> — la comm que vio más
               recientemente, entre las que vio antes de que cambiara su estado de Pago Nube. Por
               eso la suma de conversiones de MP + PP + CPT coincide exactamente con el total
-              general (1.370 all time): ya no hay doble conteo de merchants que vieron más de un
+              general (1.966 all time): ya no hay doble conteo de merchants que vieron más de un
               trigger.
             </li>
             <li>
@@ -641,19 +666,23 @@ export default function Page() {
             </li>
             <li>
               <strong>GPV generado desde la activación:</strong> suma del <code>gpv_90d_fintech</code>{' '}
-              (HubSpot) de cada merchant convertido. Como la campaña arrancó el 9 de junio (menos de
-              90 días antes de este corte), la ventana de 90 días cubre todo el período desde la
-              activación de cada merchant — antes de activar, el GPV vía Pago Nube era $0, así que
-              no hay doble conteo. Es GPV total de la tienda vía Pago Nube, no aislado 100% al
-              efecto del trigger si el merchant ya usaba el medio de pago en otro contexto.
+              (HubSpot) de cada merchant convertido. Como la campaña arrancó el 9 de junio, para la
+              mayoría de los merchants (activados dentro de los últimos 90 días) esta ventana
+              cubre todo el período desde su activación — antes de activar, el GPV vía Pago Nube
+              era $0, así que no hay doble conteo. <strong>Limitación nueva en este corte:</strong>{' '}
+              82 de los 1.966 merchants (4,2%) activaron entre el 9 y el 30 de junio, más de 90
+              días atrás de este corte — para esos casos puntuales, la ventana de 90 días puede
+              no cubrir sus primeros días de actividad, subestimando levemente su GPV individual.
+              Es GPV total de la tienda vía Pago Nube, no aislado 100% al efecto del trigger si el
+              merchant ya usaba el medio de pago en otro contexto.
             </li>
             <li>
               <strong>GMV desde activación:</strong> ventas totales (todos los medios de pago) de
               cada merchant convertido, sumadas desde su fecha real de activación (no una ventana
               fija) hasta hoy — mismo criterio temporal que el GPV, para que la comparación entre
               ambos sea justa. Fuente: NuvemLens (<code>orders_gmv_store_daily</code>), cruzado por
-              store_id contra la fecha de activación de cada merchant. 92 de los 1.370 merchants no
-              tuvieron ventas registradas desde que activaron (probablemente muy nuevos o sin
+              store_id contra la fecha de activación de cada merchant. 107 de los 1.966 merchants
+              no tuvieron ventas registradas desde que activaron (probablemente muy nuevos o sin
               actividad reciente).
             </li>
             <li>
@@ -661,7 +690,7 @@ export default function Page() {
               número usaba una ventana fija de 90 días para todos los merchants por igual. Como el
               53% de los merchants activó recién en los últimos 30 días, esa ventana fija incluía
               muchos días de ventas <em>previas</em> a la activación (vía otros medios de pago), lo
-              que inflaba el GMV y subestimaba el % de Pago Nube (mostraba 29,5% en vez del ~52%
+              que inflaba el GMV y subestimaba el % de Pago Nube (mostraba 29,5% en vez del ~50%
               real). Se corrigió anclando el GMV a la fecha de activación real de cada merchant.
             </li>
             <li>
@@ -672,9 +701,9 @@ export default function Page() {
               imposible si midieran el mismo período— es evidencia de que el merchant ya facturaba
               con Pago Nube antes de la fecha de reactivación registrada, y se excluyó ese $ del
               cálculo (las conversiones no cambian, solo el GPV/GMV atribuido). Reactivaciones
-              contaminadas encontradas: PP 37 de 82 (45%), MP 36 de 62 (58%), CPT 27 de 96 (28%).
-              Esto bajó el ratio de PP de 82,4% a 64,9%, el de MP de 57,5% a 56,8%, y el de CPT de
-              52,2% a 46,9%.
+              contaminadas encontradas (jun-sep): MP 79 de 134 (59%), PP 60 de 137 (44%), CPT 63 de
+              169 (37%). Los montos de GPV/GMV por campaña ya están publicados netos de esta
+              corrección.
             </li>
             <li>
               <strong>Equivalente en USD:</strong> se muestra como referencia junto a cada monto en
@@ -693,7 +722,7 @@ export default function Page() {
             <li>
               Views y views únicos generales sí son la suma directa de las 3 comms.
             </li>
-            <li>Ventana "All time": 9 jun 2026 (activación) – 31 ago 2026.</li>
+            <li>Ventana "All time": 9 jun 2026 (activación) – 30 sep 2026.</li>
           </ul>
         </div>
       </footer>
